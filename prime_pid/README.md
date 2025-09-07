@@ -29,18 +29,18 @@ Test the modification by writing a user program that forks a child and displays 
    ```
 
 2. Add the new program to Makefile:
-  ```bash
-  UPROGS= ... _prime_pid
-  ```
+   ```bash
+   UPROGS= ... _prime_pid
+   ```
 
 3. Build and run xv6:
-  ```bash
-  make clean
-  make qemu
-  ```
+   ```bash
+   make clean
+   make qemu
+   ```
 
 4. In the xv6 shell, run:
-  ```bash
-  prime_pid
-  ```
+   ```bash
+   prime_pid
+   ```
   
